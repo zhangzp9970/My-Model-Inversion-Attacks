@@ -1,0 +1,12 @@
+[submodule "Amplified-MIA"]
+	path = Amplified-MIA
+	url = https://github.com/zhangzp9970/Amplified-MIA
+[submodule "DA-MIA"]
+	path = DA-MIA
+	url = https://github.com/zhangzp9970/DA-MIA
+[submodule "Aug-MIA"]
+	path = Aug-MIA
+	url = https://github.com/zhangzp9970/Aug-MIA
+[submodule "Mapping-MIA"]
+	path = Mapping-MIA
+	url = https://github.com/zhangzp9970/Mapping-MIA
